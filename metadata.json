@@ -1,0 +1,6 @@
+{
+  "name": "AI Media Cleaner",
+  "description": "Free online image and video processing workspace for AI watermark removal, background removal, format conversion, compression, resizing, cropping, and video tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
